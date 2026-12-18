@@ -8,29 +8,48 @@
     <link   href="bootstrap.min.css" rel="stylesheet">
     <script src="bootstrap.bundle.min.js"></script>
     <link   href="base.css" rel="stylesheet">
+    <meta   name="viewport" content="width=device-width, initial-scale=1">
   </head>
 
   <body>
 
     <!-- Header -->
     <header class="py-3 sticky-top bg-white w-100">
-      <div class="container mx-auto row align-items-center">
-        <div class="col-md-2 text-center text-md-start">
-	  <h1><img src="image/sciot-logo.png" alt="Logo of SCIOT" class="img-fluid px-0 w-75"></h1>
-        </div>
-        <div class="col-md-7 text-center text-md-center">
-          <h2 class="text-primary">New scalable I/O techniques for hybrid HPC and Data Intensive workloads (SCIOT - SCalable I/O Techniques).</h2>
-        </div>
-        <div class="col-md-3 text-center text-md-start px-0">
-          <img src="logo/logo_sponsors.png" alt="Logo of Ministerio, EU, and AEI" class="img-fluid object-fit-contain">
-        </div>
+      <div class="container-fluid">
+       <div class="mx-auto row align-items-center">
+           <div class="col-3 col-md-2 order-2 order-md-1 text-center text-md-start">
+               <h1>
+                   <img src="image/sciot-logo.png"
+                        alt="Logo of SCIOT"
+                        class="img-fluid px-0 w-75">
+               </h1>
+           </div>
+           <div class="col-12 col-md-7 order-1 order-md-2 text-center">
+               <h2 class="text-primary">New scalable I/O techniques for hybrid HPC and Data Intensive workloads (SCIOT - SCalable I/O Techniques).</h2>
+           </div>
+           <div class="col-9 col-md-3 order-3 text-center text-md-start px-0">
+               <img src="logo/logo_sponsors.png"
+                    alt="Logo of Ministerio, EU, and AEI"
+                    class="img-fluid object-fit-contain">
+           </div>
+       </div>
       </div>
 
       <div class="row mt-3 bg-black ">
         <div class="col">
-       <nav class="navbar navbar-expand-lg navbar-dark bg-dark pt-2 border-top">
-       <div class="container-fluid">
-       <div class="collapse navbar-collapse justify-content-center">
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark pt-2 border-top">
+        <div class="container-fluid">
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSCIOT"
+                aria-controls="navbarSCIOT"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="navbarSCIOT">
+
         <ul class="navbar-nav">
             <li class="nav-item px-2">
                 <a class="nav-link text-white dropdown-closer" href="#sponsors">Sponsors</a>
